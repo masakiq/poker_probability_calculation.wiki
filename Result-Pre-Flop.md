@@ -1,4 +1,6 @@
 ## Pre-Flop
+
+```bash
 Your hands are 1s 2h.
 Try times is 100000.
 --------------------
@@ -320,3 +322,4 @@ four_of_a_kind     0.88 %
 straight_flush     0.02 %
 --------------------
 time cost : 64.86s
+```
